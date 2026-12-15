@@ -14,12 +14,7 @@
 
 ---
 
-> [!WARNING]
-> **非官方文档**，与 DeepSeek、DSH 及上游插件作者均无关联。仅供学习和参考，按本文操作的风险自负。
-> 文中所有 `<尖括号>` 都是占位符，**请勿把你填好的版本发到公开仓库**。
-
-> [!NOTE]
-> **如果你是 AI Agent**：请直接阅读 [`AGENTS.md`](AGENTS.md) —— 那里有可执行的任务清单和每一步的验收标准。
+> 非官方社区文档，与 DeepSeek 及上游插件作者无关联，仅供学习参考 · AI Agent 请直接读 [`AGENTS.md`](AGENTS.md)
 
 ---
 
@@ -37,6 +32,7 @@
 - [安全与隐私](#security)
 - [已知限制](#limits)
 - [参考](#references)
+- [声明](#disclaimer)
 - [License](#license)
 
 ---
@@ -277,6 +273,16 @@ cloudflared --config <config.yml> --edge-ip-version 4 --protocol http2 tunnel ru
 - Cloudflare Tunnel：<https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/>
 
 实测版本（2026-12）：DSH 桌面端 `0.3.0-rc.1` · `ds-harness-remote` `0.6.11` · DSH Go `1.0.9` · `cloudflared` `2026.12.0` · Tailscale `1.106.4` · Docker Desktop 引擎 `29.5.3`
+
+<a id="disclaimer"></a>
+## 声明
+
+> [!WARNING]
+> **非官方文档**，与 DeepSeek、DSH 及上游插件作者均无关联。仅供学习和参考，按本文操作的风险自负。
+> 文中所有 `<尖括号>` 都是占位符，**请勿把你填好的版本发到公开仓库**。
+
+> [!NOTE]
+> **如果你是 AI Agent**：请直接阅读 [`AGENTS.md`](AGENTS.md) —— 那里有可执行的任务清单和每一步的验收标准。
 
 <a id="license"></a>
 ## License
