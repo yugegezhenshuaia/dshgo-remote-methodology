@@ -182,7 +182,7 @@ curl.exe -s -i --noproxy "*" -H "Connection: Upgrade" -H "Upgrade: websocket" `
 cloudflared 挂了公网入口就整体不可用。可选做法（任选其一）：
 
 - 用 Windows 计划任务 + 一个 `.vbs` 隐藏启动器：`wscript.exe` 是 GUI 子系统程序，**不分配控制台，不会闪窗**；`.vbs` 里只写 ASCII。
-- 或做一个每 5 分钟跑一次的健康检查脚本（检测进程是否在跑，不在就用隐藏方式拉起），参见 [`examples/watchdog.ps1`](../examples/watchdog.ps1)。
+- 或做一个每 5 分钟跑一次的健康检查脚本（检测进程是否在跑，不在就用隐藏方式拉起），参见 [`scripts/watchdog.ps1`](../scripts/watchdog.ps1)。
 
 > **编码坑**：`.vbs` 必须是**纯 ASCII**（带中文的无 BOM UTF-8 会让 wscript 解析失败并静默不启动）；`.ps1` 必须存为 **UTF-8 with BOM**（Windows PowerShell 5.1 会把无 BOM 的 UTF-8 当 GBK 解读，中文注释可能吃掉换行，把变量赋值并进注释）。
 
