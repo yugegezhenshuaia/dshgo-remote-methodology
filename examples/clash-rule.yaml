@@ -1,0 +1,17 @@
+# 代理软件（mihomo / Clash 系）规则示例
+#
+# 目的：让 cloudflared 的流量走香港节点，Cloudflare 就会把隧道分配到香港边缘。
+#
+# 注意：
+#   1. 这条规则必须放在已有 `rules:` 下面的【第一条】，不要另起一个 `rules:` 键
+#      （YAML 不允许重复键，会报 mapping key "rules" already defined）
+#   2. `HK` 换成你自己的香港分组名；不要写 DIRECT
+#   3. cloudflared 启动时要带 --edge-ip-version 4 --protocol http2
+#      （IPv6 会绕过 ipv6:false 的 TUN；UDP 的 PROCESS-NAME 匹配不生效）
+
+rules:
+  - PROCESS-NAME,cloudflared.exe,HK
+  # ... 以下是文件里原有的其它规则，保持不动
+  # - DOMAIN-SUFFIX,example.com,DIRECT
+  # - GEOIP,CN,DIRECT
+  # - MATCH,Final

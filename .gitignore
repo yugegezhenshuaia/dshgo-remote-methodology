@@ -1,0 +1,20 @@
+# Local logs and backups
+*.log
+*.log.out
+*.bak
+*.bak-*
+*backup*.json
+
+# Secrets: NEVER commit these
+*.pem
+.env
+.env.*
+state.json
+cert.pem
+*-credentials.json
+cloudflared/*.json
+.cloudflared/
+
+# Local example fill-ins (user copies)
+config.yml
+watchdog.log

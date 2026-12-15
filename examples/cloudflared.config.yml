@@ -1,0 +1,15 @@
+# Cloudflare Tunnel 配置示例
+# 复制为 config.yml 并替换占位符。凭据文件由 `cloudflared tunnel create` 生成，切勿提交到仓库。
+
+tunnel: <TUNNEL_ID>
+credentials-file: <PATH_TO_TUNNEL_CREDENTIALS_JSON>
+
+no-autoupdate: true
+loglevel: info
+
+ingress:
+  # 公网域名 → 本机只绑回环的自建 Server 容器
+  - hostname: <YOUR_DOMAIN>
+    service: http://127.0.0.1:<HOST_PORT>
+  # 未匹配的请求一律 404，避免隧道变成开放代理
+  - service: http_status:404
